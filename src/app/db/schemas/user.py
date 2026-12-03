@@ -10,6 +10,7 @@ class UserOutput(BaseModel):
     id: int
     first_name: str
     last_name: str
+    email: str
 
 class UserInUpdate(BaseModel):
     id: int
